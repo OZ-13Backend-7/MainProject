@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+tortoise-orm
+asyncpg
+httpx
+beautifulsoup4
+anyio
+pytest
+pytest-asyncio
